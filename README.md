@@ -1,7 +1,7 @@
 <h2 align="center">Awesome Google Sheet</h2>
 
 <p align="center">
-  Super useful <a href="https://www.google.com/sheets/about/">Google sheets</a> for just about anything! ⭐️
+  Super useful <a href="https://www.google.com/sheets/about/">Google sheets</a> for just about anything! ג­ן¸
   <br />
   <br />
   <a href="https://github.com/sindresorhus/awesome">
@@ -24,3 +24,4 @@
 - [Buy vs rent a house](https://drive.google.com/file/d/1t8W_KdcvQWdHmAbJ3rF21rQMNkp-VI4l/view) - by Ankur Warikoo
 - [What Car can I buy](https://docs.google.com/spreadsheets/d/1wXr_HJrs7DmDgZNdUhdEiqZtqyxnra_iF9xbD8A4zAU) - by Ankur Warikoo
 - [Compound interest calculator](https://docs.google.com/spreadsheets/d/1g_RH7jzYLFrsIj4FkM87tKVKXX2ECsszt4tK6rfhONw/edit?usp=sharing) - by Kushagra Gour
+- [2027 Monthly Expense, VAT & Bank Reconciliation](https://docs.google.com/spreadsheets/d/1HAS4FOcdMAhCij1zIp8q5BxKKp2pNRB4kBWExy1XKfs/copy) - by Lu Flow
